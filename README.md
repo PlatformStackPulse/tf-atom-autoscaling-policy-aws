@@ -23,7 +23,7 @@ Terraform atom that defines an AWS Auto Scaling policy (`aws_autoscaling_policy`
 
 ```hcl
 module "cpu_scaling_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-autoscaling-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-autoscaling-policy-aws.git?ref=v1.2.1"
 
   namespace = "eg"
   stage     = "prod"
